@@ -112,8 +112,8 @@ var LINE_Y = 62;    /* 死亡线 */
 
 /* ================= 初始化 ================= */
 function computeRadii(){
-  var base = Math.max(11, W * 0.043);
-  var maxR = W * 0.205;
+  var base = Math.max(15, W * 0.057);
+  var maxR = W * 0.240;
   var g = Math.pow(maxR / base, 1 / (LEVELS - 1));
   R = [];
   for (var i = 0; i < LEVELS; i++) R.push(base * Math.pow(g, i));
